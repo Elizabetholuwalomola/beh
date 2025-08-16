@@ -1,0 +1,148 @@
+:root {
+  --color-primary: #010905;
+  --color-secondary: #1a211e;
+  --color-text-light: #ffffff;
+  --color-text-dark: #010905;
+  --color-accent: #1c5b80;
+  --font-heading: 'Lora', serif;
+  --font-body: 'Public Sans', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-primary);
+  color: var(--color-text-light);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.container {
+  width: 100%;
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 80px;
+  padding-right: 80px;
+}
+
+.section {
+  padding-top: 112px;
+  padding-bottom: 112px;
+  overflow: hidden;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.section-title h2 {
+  font-family: var(--font-heading);
+  font-size: 52px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.52px;
+  margin-bottom: 24px;
+}
+
+.section-title p {
+  font-size: 18px;
+  line-height: 1.5;
+  max-width: 768px;
+  margin: 0 auto;
+}
+
+.btn {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 100px;
+  font-weight: 500;
+  text-align: center;
+  transition: opacity 0.3s ease;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.btn-primary {
+  background-color: var(--color-accent);
+  border: 1px solid var(--color-accent);
+  color: var(--color-text-light);
+}
+
+.btn-light {
+  background-color: var(--color-text-light);
+  border: 1px solid var(--color-text-light);
+  color: var(--color-text-dark);
+}
+
+@media (max-width: 1024px) {
+  .container {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+  .section {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+  .section-title h2 {
+    font-size: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+  .section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+  .section-title {
+    margin-bottom: 48px;
+  }
+  .section-title h2 {
+    font-size: 36px;
+  }
+  .section-title p {
+    font-size: 16px;
+  }
+}
+
+
+
+.container {
+  width: 100%;
+  padding: 0 20px;
+}
+
+/* Only box it on large desktop screens */
+@media screen and (min-width: 1440px) {
+  .container {
+    max-width: 1650px;
+    margin: 0 auto;
+  }
+}
